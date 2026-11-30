@@ -7,6 +7,8 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+## [0.1.0-beta.4] - 2026-11-30
+
 ### Added
 
 - The `breakpoint` scale, `breakpoint.sm` (560 px), `md` (768 px), `lg` (1024 px) and `xl` (1440 px): the widths at
