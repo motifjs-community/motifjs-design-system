@@ -110,5 +110,33 @@
       "$description": "Border widths.",
       "$type": "dimension"
     }
+  },
+  "breakpoint": {
+    "$description": "Widths at which a layout changes, measured on the container it fills, not on the screen: sm from 560 px (a large phone, a narrow pane), md from 768 px (a tablet held upright), lg from 1024 px (a tablet on its side, a small desktop), xl from 1440 px (a wide desktop). Narrower than sm is xs.",
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 560,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 768,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 1024,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 1440,
+        "unit": "px"
+      }
+    }
   }
 }

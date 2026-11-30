@@ -7,6 +7,11 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+### Added
+
+- The `breakpoint` scale, `breakpoint.sm` (560 px), `md` (768 px), `lg` (1024 px) and `xl` (1440 px): the widths at
+  which a layout changes, measured on the container it fills rather than on the screen. Narrower than `sm` is `xs`.
+
 ## [0.1.0-beta.3] - 2026-11-07
 
 ### Added
