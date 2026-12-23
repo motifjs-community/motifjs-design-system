@@ -325,15 +325,18 @@
       }
     },
     "info": {
-      "$description": "A neutral notice (information, not success, caution or danger).",
+      "$description": "Information: a notice that is not success, caution or danger, in a colour of its own.",
+      "fg": {
+        "$value": "{color.info.light}"
+      },
       "subtle": {
-        "$value": "{color.bg.layer}"
+        "$value": "{color.info.light-bg}"
       },
       "solid": {
-        "$value": "{color.fg.secondary}"
+        "$value": "{color.info.light}"
       },
       "on-solid": {
-        "$value": "{color.bg.canvas}"
+        "$value": "{color.white}"
       }
     },
     "selection": {

@@ -629,23 +629,42 @@
       }
     },
     "info": {
-      "$description": "A neutral notice (information, not success, caution or danger).",
+      "$description": "Information: a notice that is not success, caution or danger, in a colour of its own.",
+      "fg": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.9216,
+            1
+          ],
+          "hex": "#99ebff"
+        }
+      },
       "subtle": {
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0.1804,
-            0.1804,
-            0.1804
+            0,
+            0.2627,
+            0.4667
           ],
-          "hex": "#2e2e2e"
+          "hex": "#004377"
         }
       },
       "solid": {
-        "$value": "{color.accent.solid}"
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3765,
+            0.8039,
+            1
+          ],
+          "hex": "#60cdff"
+        }
       },
       "on-solid": {
-        "$value": "{color.accent.on-solid}"
+        "$value": "{color.black}"
       }
     },
     "selection": {

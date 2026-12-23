@@ -221,11 +221,11 @@
         "$value": {
           "colorSpace": "srgb",
           "components": [
-            0,
-            0,
-            0
+            1,
+            1,
+            1
           ],
-          "alpha": 0.1
+          "alpha": 0.08
         }
       },
       "surface": {
@@ -333,15 +333,18 @@
       }
     },
     "info": {
-      "$description": "A neutral notice (information, not success, caution or danger).",
+      "$description": "Information: a notice that is not success, caution or danger, in a colour of its own.",
+      "fg": {
+        "$value": "{color.info.dark}"
+      },
       "subtle": {
-        "$value": "{color.bg.layer}"
+        "$value": "{color.info.dark-bg}"
       },
       "solid": {
-        "$value": "{color.fg.secondary}"
+        "$value": "{color.info.dark}"
       },
       "on-solid": {
-        "$value": "{color.bg.canvas}"
+        "$value": "{color.black}"
       }
     },
     "selection": {

@@ -7,6 +7,24 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+### Added
+
+- `color.info.fg`: the text and icon colour of information, as `success.fg`, `caution.fg` and `danger.fg` are of
+  their status. It is mapped in forced colors and checked for contrast on the page, on a surface and on `info.subtle`.
+- Primitives for it: `color.azure.*` (Material), `color.sky.*` (Lilac), `color.steel.*` (Lounge) and
+  `color.info.light`, `light-bg`, `dark`, `dark-bg` (Tactile).
+
+### Changed
+
+- Information has a colour of its own in every design language instead of the page's greys (or, in Fluent, the
+  accent): `color.info.subtle`, `solid` and `on-solid` are a blue that sits in each palette, apart from the accent
+  and from success, caution and danger. Material adds it as M3 adds a custom colour (an azure tonal palette, not
+  harmonised); Fluent takes the default system blue of WinUI for the solid and the text and a light blue of its palette
+  for the fill; Tactile's high contrast uses its link colour.
+- High contrast: `color.fill.subtle.secondary` and `tertiary` are white over what lies under them, the same grey on
+  the page as before; over a selected or highlighted fill they lighten it instead of covering it.
+- Tactile dark: `color.stroke.card` is a light line, so a card on a surface of its own colour keeps its edge.
+
 ## [0.1.0-beta.4] - 2026-11-30
 
 ### Added

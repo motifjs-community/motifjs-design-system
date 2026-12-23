@@ -88,11 +88,28 @@
         }
       },
       "subtle": {
+        "$description": "White over what lies under it: on the page it is the hover and pressed grey, and over a selected or highlighted fill it lightens that fill instead of covering it.",
         "secondary": {
-          "$value": "{color.contrast.hover}"
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.2275
+          }
         },
         "tertiary": {
-          "$value": "{color.contrast.pressed}"
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.3333
+          }
         }
       },
       "accent-disabled": {
@@ -221,15 +238,18 @@
       }
     },
     "info": {
-      "$description": "A neutral notice (information, not success, caution or danger).",
+      "$description": "Information: a notice that is not success, caution or danger, in a colour of its own.",
+      "fg": {
+        "$value": "{color.contrast.link}"
+      },
       "subtle": {
-        "$value": "{color.bg.layer}"
+        "$value": "{color.black}"
       },
       "solid": {
-        "$value": "{color.fg.primary}"
+        "$value": "{color.contrast.link}"
       },
       "on-solid": {
-        "$value": "{color.bg.canvas}"
+        "$value": "{color.black}"
       }
     },
     "selection": {

@@ -120,6 +120,7 @@
       --mx-color-caution-subtle: Canvas;
       --mx-color-info-solid: CanvasText;
       --mx-color-info-on-solid: Canvas;
+      --mx-color-info-fg: CanvasText;
       --mx-color-info-subtle: Canvas;
       --mx-color-selection-bg: SelectedItem;
       --mx-color-selection-fg: SelectedItemText;

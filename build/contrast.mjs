@@ -45,6 +45,10 @@ export const CONTRAST_PAIRS = [
   ['color.caution.fg', 'color.bg.canvas'],
   ['color.caution.fg', 'color.bg.surface'],
   ['color.caution.fg', 'color.caution.subtle'],
+  ['color.info.fg', 'color.bg.canvas'],
+  ['color.info.fg', 'color.bg.surface'],
+  ['color.info.fg', 'color.info.subtle'],
+  ['color.info.on-solid', 'color.info.solid'],
 ];
 
 export const required = (theme) => (theme === 'high-contrast' ? 7 : 4.5);

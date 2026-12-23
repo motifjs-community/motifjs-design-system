@@ -1969,6 +1969,204 @@
         }
       },
       "$description": "Lilac danger: a rose red, darker than the jade in light mode."
+    },
+    "azure": {
+      "20": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.2,
+            0.3333
+          ],
+          "hex": "#003355"
+        }
+      },
+      "30": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.2902,
+            0.4706
+          ],
+          "hex": "#004a78"
+        }
+      },
+      "40": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.3843,
+            0.6157
+          ],
+          "hex": "#00629d"
+        }
+      },
+      "80": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.7961,
+            1
+          ],
+          "hex": "#99cbff"
+        }
+      },
+      "90": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8118,
+            0.898,
+            1
+          ],
+          "hex": "#cfe5ff"
+        }
+      },
+      "$description": "Azure tones for information in Material: HCT hue 250, chroma 48, a custom colour as M3 adds one, kept apart from the violet primary and not harmonised."
+    },
+    "sky": {
+      "22": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0196,
+            0.2196,
+            0.3333
+          ],
+          "hex": "#053855"
+        }
+      },
+      "25": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0667,
+            0.2471,
+            0.3647
+          ],
+          "hex": "#113f5d"
+        }
+      },
+      "38": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0706,
+            0.3686,
+            0.549
+          ],
+          "hex": "#125e8c"
+        }
+      },
+      "44": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1608,
+            0.4275,
+            0.6078
+          ],
+          "hex": "#296d9b"
+        }
+      },
+      "84": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6667,
+            0.8431,
+            1
+          ],
+          "hex": "#aad7ff"
+        }
+      },
+      "94": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8863,
+            0.9373,
+            1
+          ],
+          "hex": "#e2efff"
+        }
+      },
+      "$description": "Sky tones for information in Lilac: a soft pastel blue on the tone steps of jade and rose."
+    },
+    "steel": {
+      "dark": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6,
+            0.7529,
+            0.8706
+          ],
+          "hex": "#99c0de"
+        }
+      },
+      "dark-bg": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1176,
+            0.1608,
+            0.1961
+          ],
+          "hex": "#1e2932"
+        }
+      },
+      "$description": "Steel blue for information in Lounge: the cool opposite of the warm brass."
+    },
+    "info": {
+      "light": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.3804,
+            0.651
+          ],
+          "hex": "#0061a6"
+        }
+      },
+      "light-bg": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9059,
+            0.9333,
+            0.9922
+          ],
+          "hex": "#e7eefd"
+        }
+      },
+      "dark": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5647,
+            0.749,
+            0.9765
+          ],
+          "hex": "#90bff9"
+        }
+      },
+      "dark-bg": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1373,
+            0.1765,
+            0.2275
+          ],
+          "hex": "#232d3a"
+        }
+      }
     }
   }
 }
