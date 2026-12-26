@@ -7,6 +7,8 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+## [0.1.0-beta.5] - 2026-12-26
+
 ### Added
 
 - `color.info.fg`: the text and icon colour of information, as `success.fg`, `caution.fg` and `danger.fg` are of
