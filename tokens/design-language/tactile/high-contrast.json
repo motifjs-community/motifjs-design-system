@@ -160,6 +160,9 @@
       "surface": {
         "$value": "{color.contrast.text}"
       },
+      "shape": {
+        "$value": "{color.contrast.text}"
+      },
       "divider": {
         "$value": "{color.contrast.text}"
       }

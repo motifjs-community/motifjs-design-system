@@ -261,6 +261,7 @@ exports[`token source > token names are unique and stable (public API) 1`] = `
   "color.stroke.control.strong",
   "color.stroke.divider",
   "color.stroke.on-accent-bottom",
+  "color.stroke.shape",
   "color.stroke.surface",
   "color.success.dark",
   "color.success.dark-bg",

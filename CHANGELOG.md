@@ -7,6 +7,12 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+### Added
+
+- `color.stroke.shape`: the outline of a shape that only a faint fill tells apart (a chip, an avatar, a subtle badge).
+  It is transparent in every theme and takes the text's colour in high contrast and in forced colors, where such a fill
+  is the page's own black.
+
 ## [0.1.0-beta.5] - 2026-12-26
 
 ### Added

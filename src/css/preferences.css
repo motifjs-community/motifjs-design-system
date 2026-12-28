@@ -79,6 +79,7 @@
       --mx-color-stroke-on-accent-bottom: ButtonBorder;
       --mx-color-stroke-card: CanvasText;
       --mx-color-stroke-surface: CanvasText;
+      --mx-color-stroke-shape: CanvasText;
       --mx-color-stroke-divider: CanvasText;
       --mx-color-highlight-control: Canvas;
       --mx-color-accent-solid: Highlight;

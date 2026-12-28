@@ -207,6 +207,17 @@
       "surface": {
         "$value": "{color.lavender.22}"
       },
+      "shape": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0
+        }
+      },
       "divider": {
         "$value": "{color.lavender.22}"
       }

@@ -250,6 +250,7 @@ export const tokens = {
   'color.stroke.on-accent-bottom': { cssVar: '--mx-color-stroke-on-accent-bottom', type: 'color', layer: 'semantic' },
   'color.stroke.card': { cssVar: '--mx-color-stroke-card', type: 'color', layer: 'semantic' },
   'color.stroke.surface': { cssVar: '--mx-color-stroke-surface', type: 'color', layer: 'semantic' },
+  'color.stroke.shape': { cssVar: '--mx-color-stroke-shape', type: 'color', layer: 'semantic' },
   'color.stroke.divider': { cssVar: '--mx-color-stroke-divider', type: 'color', layer: 'semantic' },
   'color.highlight.control': { cssVar: '--mx-color-highlight-control', type: 'color', layer: 'semantic' },
   'color.danger.solid': { cssVar: '--mx-color-danger-solid', type: 'color', layer: 'semantic' },
