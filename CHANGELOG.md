@@ -7,6 +7,8 @@ renaming one is a breaking change and is announced one minor version ahead with 
 
 ## [Unreleased]
 
+## [0.1.0-beta.6] - 2026-12-29
+
 ### Added
 
 - `color.stroke.shape`: the outline of a shape that only a faint fill tells apart (a chip, an avatar, a subtle badge).
